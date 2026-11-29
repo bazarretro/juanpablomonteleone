@@ -3,3 +3,9 @@
 
 /assets/*
   Cache-Control: public, max-age=604800
+
+# Las direcciones *.pages.dev (vista previa) no se indexan; el dominio propio sí.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
