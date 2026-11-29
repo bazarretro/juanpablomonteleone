@@ -470,3 +470,6 @@ h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.32rem; line-h
 .faq details[open] { box-shadow: none; border-color: var(--linea-clara); }
 .faq summary { padding: 1.15rem 0; }
 .faq .resp { padding: 0 0 1.3rem; }
+/* Rótulos: sin la rayita de plantilla. Llevan el rombo de bronce que ya usa la web en la portada (◆ Abogado UNLP). */
+.rotulo::before { width: 6px; height: 6px; background: currentColor; transform: rotate(45deg); }
+.encabezado.centro .rotulo::after { content: none; }
