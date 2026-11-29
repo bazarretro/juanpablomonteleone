@@ -455,3 +455,18 @@ h3 { font-family: var(--f-display); font-weight: 600; font-size: 1.32rem; line-h
 .cta-final .sit-msg { margin: 1.4rem auto 0; padding: .9rem 1.1rem; background: var(--noche-3); border-left: 3px solid var(--bronce); border-radius: var(--radio); color: var(--claro); font-size: 1.05rem; text-align: left; max-width: 34em; }
 .sit-borrar { display: block; margin: .8rem auto 0; background: none; border: 0; color: var(--claro-2); text-decoration: underline; font: inherit; font-size: .95rem; cursor: pointer; min-height: 44px; padding: 0 .8rem; }
 .sit-borrar:hover { color: var(--bronce-claro); }
+
+/* ===== Sin plantilla (29/11/2026) ===== */
+/* La animación de entrada queda solo en la portada y en el emblema de Atenea; el resto ya está a la vista. */
+.js .rv { opacity: 1; transform: none; transition: none; }
+/* "Con estrategia." en bronce liso: el brillo con degradé es un recurso de plantilla. */
+.hero h1 em { color: var(--bronce); background: none; -webkit-background-clip: border-box; background-clip: border-box; }
+/* Cómo trabajo: pasos con el número romano y una regla de bronce, sin tarjetas. */
+.paso { padding: 1.2rem 0 0; border: 0; border-top: 2px solid var(--bronce); border-radius: 0; background: none; }
+.paso:hover { transform: none; background: none; }
+/* Preguntas: lista separada por líneas, sin cajas. */
+.faq { gap: 0; border-top: 1px solid var(--linea-clara); }
+.faq details { border: 0; border-bottom: 1px solid var(--linea-clara); border-radius: 0; background: none; }
+.faq details[open] { box-shadow: none; border-color: var(--linea-clara); }
+.faq summary { padding: 1.15rem 0; }
+.faq .resp { padding: 0 0 1.3rem; }
