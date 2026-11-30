@@ -1,3 +1,21 @@
+/* Medición (GA4 G-BYMF23DK7K, propiedad en la cuenta de Analytics de Leandro Grisin).
+   Eventos: contactar_whatsapp {ubicacion} · llamar {ubicacion} · contactar_mail {ubicacion}.
+   Tráfico propio: entrar una vez con ?yo=1 en cada navegador (?yo=0 lo revierte). */
+(function(){
+  try{var q=new URLSearchParams(location.search).get('yo');
+    if(q==='1')localStorage.setItem('jpm-yo','1');if(q==='0')localStorage.removeItem('jpm-yo');
+    if(localStorage.getItem('jpm-yo')==='1')return}catch(e){}
+  var ID='G-BYMF23DK7K';
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());gtag('config',ID);
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+  function lugar(el){var c=el.closest('header,footer,[id]');if(!c)return 'otro';if(c.tagName==='HEADER')return 'encabezado';if(c.tagName==='FOOTER')return 'pie';return c.id}
+  document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'',d={ubicacion:lugar(a),pagina:location.pathname};
+    if(/wa\.me|api\.whatsapp/.test(h))gtag('event','contactar_whatsapp',d);
+    else if(h.indexOf('tel:')===0)gtag('event','llamar',d);
+    else if(h.indexOf('mailto:')===0)gtag('event','contactar_mail',d);},true);
+})();
+
 (function () {
   var doc = document.documentElement;
   var reducir = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
